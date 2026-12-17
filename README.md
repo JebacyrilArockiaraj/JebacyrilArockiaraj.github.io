@@ -17,7 +17,7 @@ Open `index.html` in a browser. All navigation uses relative file paths, so the 
 
 ## Editing
 
-Edit each HTML file to update its content. Shared styles are in `site.css`; `site.js` controls the accessible mobile navigation. The portrait is `assets/profile.png`. The header and footer are included in each HTML page; update all six when changing navigation or profile links.
+Edit each HTML file to update its content. Shared styles are in `site.css`; `site.js` controls the accessible mobile navigation. The portrait is `assets/profile.png`. The header and footer are included in each HTML page; update all six when changing navigation or footer information. Profile links are grouped beside the CV link on the home page.
 
 The home-page CV link points to `assets/cv.pdf`. Upload the final PDF at that exact path and commit it to `main` to make the link work; the PDF is intentionally pending the author's later upload.
 
