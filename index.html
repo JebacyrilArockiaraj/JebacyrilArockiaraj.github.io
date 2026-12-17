@@ -1,277 +1,94 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Personal academic website of Jebacyril Arockiaraj."
-    />
-    <title>Jebacyril Arockiaraj</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <main class="page">
-      <header class="intro" aria-labelledby="name">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jebacyril Arockiaraj, Ph.D. student at USC researching efficient machine learning systems through algorithm design and hardware-software codesign.">
+  <meta name="theme-color" content="#172c40">
+  <meta property="og:title" content="Home | Jebacyril Arockiaraj">
+  <meta property="og:description" content="Jebacyril Arockiaraj, Ph.D. student at USC researching efficient machine learning systems through algorithm design and hardware-software codesign.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jebacyrilarockiaraj.github.io/">
+  <title>Home | Jebacyril Arockiaraj</title>
+  <link rel="canonical" href="https://jebacyrilarockiaraj.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-name" href="index.html">Jebacyril Arockiaraj</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">
+        <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+        Menu
+      </button>
+      <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="news/index.html">News</a>
+        <a href="publications/index.html">Publications</a>
+        <a href="experience/index.html">Experience</a>
+        <a href="teaching/index.html">Teaching</a>
+        <a href="service/index.html">Service &amp; awards</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <div class="container main-content">
+      <section class="intro" aria-labelledby="intro-heading">
+        <figure class="portrait">
+          <img src="assets/profile.png" alt="Portrait of Jebacyril Arockiaraj" width="218" height="218" fetchpriority="high">
+        </figure>
         <div class="intro-copy">
-          <h1 id="name">Jebacyril Arockiaraj</h1>
-          <p class="lead">
-            Hi! I am a Ph.D. student at USC working on efficient edge
-            intelligence through hardware-software codesign. My research
-            explores continual learning, hyperdimensional computing, and
-            FPGA-based acceleration for adaptive, resource-efficient ML
-            systems.
-          </p>
-          <nav class="links" aria-label="Profile links">
-            <a href="mailto:arockiar@usc.edu">Email</a>
-            <a href="https://scholar.google.com/citations?user=dSk9es4AAAAJ&hl=en">Google Scholar</a>
-            <a href="https://www.linkedin.com/in/jebacyril-arockiaraj">LinkedIn</a>
-          </nav>
+          <p class="eyebrow">Ph.D. student · Electrical Engineering</p>
+          <h1 id="intro-heading">Jebacyril Arockiaraj</h1>
+          <p>I am a Ph.D. student at the <a href="https://www.usc.edu/">University of Southern California</a>, advised by <a href="https://sites.usc.edu/prasanna/">Professor Viktor Prasanna</a>. My research focuses on efficient machine learning systems through algorithm design and hardware-software codesign.</p>
+          <p>My research explores continual learning, hyperdimensional computing, and FPGA-based acceleration for adaptive, resource-efficient machine learning systems. I am part of USC’s <a href="https://sites.usc.edu/fpga/">FPGA/Parallel Computing Lab</a>.</p>
+          <p>I love teaching, especially those moments when something finally clicks for a student. When I’m not busy with research, you’ll probably find me fussing over my spider plants, crotons, and pothos or experimenting with Italian and Chinese recipes.</p>
+          <div class="intro-actions">
+            <a class="button" href="publications/index.html">Explore my research</a>
+            <a class="button button-secondary" href="assets/cv.pdf" aria-label="Curriculum vitae (PDF)">CV (PDF)</a>
+            <a class="button button-secondary" href="mailto:arockiar@usc.edu"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Get in touch</a>
+          </div>
         </div>
-        <aside class="portrait" aria-label="Profile portrait">
-          <img src="assets/profile.png" alt="Jebacyril Arockiaraj" />
-        </aside>
-      </header>
-
-      <section class="section" aria-labelledby="news-heading">
-        <h2 id="news-heading">News</h2>
-        <ul class="news-list">
-          <li>
-            <time datetime="2026-06">Jun. 2026</time>
-            Accurate and Resource-Efficient Federated Continual Learning
-            released as an arXiv preprint.
-          </li>
-          <li>
-            <time datetime="2026-05">May. 2026</time>
-            ImageHD got accepted at FCCM 2026.
-          </li>
-          <li>
-            <time datetime="2026-03">Mar. 2026</time>
-            HyperX got accepted at CF 2026.
-          </li>
-          <li>
-            <time datetime="2025-09">Sep. 2025</time>
-            System-Level Performance Modeling of Photonic In-Memory Computing
-            got accepted at HPEC 2025.
-          </li>
-          <li>
-            <time datetime="2025-04">Apr. 2025</time>
-            Passed Ph.D. screening exam in EE-Computers.
-          </li>
-          <li>
-            <time datetime="2024-08">Aug. 2024</time>
-            Started working at
-            <a href="https://sites.usc.edu/fpga/">FPGA/Parallel Computing Lab</a>!
-          </li>
-        </ul>
       </section>
 
-      <section class="section" aria-labelledby="education-heading">
-        <h2 id="education-heading">Education</h2>
+      <section class="home-section" aria-labelledby="education-heading">
+        <div class="section-heading"><h2 id="education-heading">Education</h2></div>
         <ul class="education-list">
           <li>
-            <strong>University of Southern California</strong>, Los Angeles, CA
-            <br />
-            Ph.D. in Electrical Engineering, Aug. 2024 - Present
+            <p class="entry-date">Aug. 2024 – Present</p>
+            <div><h3>Ph.D. in Electrical Engineering</h3><p class="entry-description">University of Southern California</p><p class="location">Los Angeles, CA</p><p class="entry-description">CGPA: <strong>3.95/4.0</strong></p></div>
           </li>
           <li>
-            <strong>Friedrich-Alexander-Universitat Erlangen-Nurnberg</strong>,
-            Erlangen, Germany
-            <br />
-            M.Sc. in Information and Communication Technology, Embedded Systems,
-            Aug. 2024
+            <p class="entry-date">Aug. 2024</p>
+            <div><h3>M.Sc. in Information and Communication Technology</h3><p class="entry-description">Friedrich-Alexander-Universität Erlangen-Nürnberg · Embedded Systems</p><p class="location">Erlangen, Germany</p><p class="entry-description">CGPA: <strong>4.0/4.0</strong></p><span class="education-badge education-badge--gold">Siemens Master Preis · 3/250+</span></div>
           </li>
           <li>
-            <strong>Sri Sairam Engineering College, Anna University</strong>,
-            Chennai, India
-            <br />
-            B.E. in Electronics and Communication Engineering, May 2019
+            <p class="entry-date">May 2019</p>
+            <div><h3>B.E. in Electronics and Communication Engineering</h3><p class="entry-description">Anna University</p><p class="location">Chennai, India</p><p class="entry-description">CGPA: <strong>9.4/10</strong></p><span class="education-badge education-badge--gold">Gold medalist · 1 / 15,123</span></div>
           </li>
         </ul>
       </section>
-
-      <section class="section" aria-labelledby="experience-heading">
-        <h2 id="experience-heading">Professional Experience</h2>
-        <ul class="experience-list">
-          <li>
-            <strong>Research Assistant</strong>, University of Southern
-            California, Los Angeles, CA
-            <br />
-            Aug. 2024 - Present
-          </li>
-          <li>
-            <strong>Working Student</strong>, NOKIA GmbH, Nurnberg, Germany
-            <br />
-            Jul. 2023 - Aug. 2024
-          </li>
-          <li>
-            <strong>Research Assistant</strong>, Fraunhofer Institute for
-            Integrated Circuits IIS, Nurnberg, Germany
-            <br />
-            Jan. 2023 - Jun. 2023
-          </li>
-          <li>
-            <strong>Senior Engineer</strong>, Tata Elxsi Limited, Bangalore,
-            India
-            <br />
-            Sep. 2019 - Sep. 2022
-          </li>
-        </ul>
-      </section>
-
-      <section class="section" aria-labelledby="teaching-heading">
-        <h2 id="teaching-heading">Teaching Experience</h2>
-        <ul class="teaching-list">
-          <li>
-            <strong>Teaching Assistant</strong>, EE 457 - Computer Systems
-            Organization, University of Southern California
-            <br />
-            Aug. 2025 - Present
-          </li>
-          <li>
-            <strong>Tutor</strong>, Friedrich-Alexander-Universitat
-            Erlangen-Nurnberg, Erlangen, Germany
-            <br />
-            Oct. 2023 - Mar. 2024
-          </li>
-        </ul>
-      </section>
-
-      <section class="section" aria-labelledby="awards-heading">
-        <h2 id="awards-heading">Honors and Awards</h2>
-        <ul class="awards-list">
-          <li>
-            <strong>Siemens Master Preis</strong>, Siemens AG Technology
-            Munchen, 2025
-          </li>
-          <li>
-            <strong>BayernMUN Scholarship Award</strong>, United Nations
-            Society Nuremberg e.V., 2024
-          </li>
-          <li>
-            <strong>First Rank and University Gold Medallist</strong>, Anna
-            University, Chennai, 2019
-          </li>
-          <li>
-            <strong>Best Outgoing Student Award</strong>, Sri Sairam
-            Engineering College, 2019
-          </li>
-          <li>
-            <strong>Bravo Award</strong>, Tata Elxsi, 2021
-          </li>
-        </ul>
-      </section>
-
-      <section class="section" aria-labelledby="research-heading">
-        <h2 id="research-heading">Research Interests</h2>
-        <div class="tag-list" aria-label="Research topics">
-          <span>Continual Learning</span>
-          <span>Efficient ML</span>
-          <span>Hyperdimensional Computing</span>
-          <span>Hardware Acceleration</span>
-          <span>Hardware-Software Codesign</span>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-name">Jebacyril Arockiaraj</p>
+          <p class="footer-description">Ph.D. student in Electrical Engineering.</p>
         </div>
-      </section>
-
-      <section class="section" aria-labelledby="publications-heading">
-        <h2 id="publications-heading">Publications</h2>
-        <ol class="publication-list">
-          <li>
-            <article>
-              <h3>Accurate and Resource-Efficient Federated Continual Learning</h3>
-              <p class="authors">
-                Jebacyril Arockiaraj, Dhruv Parikh, Jayashree Adivarahan,
-                Rajgopal Kannan, Viktor Prasanna
-              </p>
-              <p class="venue">
-                arXiv preprint arXiv:2606.11480, 2026
-              </p>
-            </article>
-          </li>
-          <li>
-            <article>
-              <h3>
-                ImageHD: Energy-Efficient On-Device Continual Learning of
-                Visual Representations via Hyperdimensional Computing
-              </h3>
-              <p class="authors">
-                Jebacyril Arockiaraj, Dhruv Parikh, Viktor Prasanna
-              </p>
-              <p class="venue">
-                2026 IEEE 34th Annual International Symposium on
-                Field-Programmable Custom Computing Machines (FCCM), 2026
-              </p>
-            </article>
-          </li>
-          <li>
-            <article>
-              <h3>
-                HyperX: Efficient and Accurate Graph Classification with
-                Hyperdimensional Computing on FPGA
-              </h3>
-              <p class="authors">
-                Jebacyril Arockiaraj, Dhruv Parikh, Viktor Prasanna
-              </p>
-              <p class="venue">
-                23rd ACM International Conference on Computing Frontiers
-                (CF), 2026
-              </p>
-            </article>
-          </li>
-          <li>
-            <article>
-              <h3>System-Level Performance Modeling of Photonic In-Memory Computing</h3>
-              <p class="authors">
-                Jebacyril Arockiaraj, Sasindu Wijeratne, Sugeet Sunder, Md
-                Abdullah-Al Kaiser, Akhilesh Jaiswal, Ajey P. Jacob, Viktor
-                Prasanna
-              </p>
-              <p class="venue">
-                29th IEEE High Performance Extreme Computing Conference
-                (HPEC), 1-7, 2025
-              </p>
-            </article>
-          </li>
-          <li>
-            <article>
-              <h3>
-                Primitive-Driven Acceleration of Hyperdimensional Computing for
-                Real-Time Image Classification
-              </h3>
-              <p class="authors">
-                Dhruv Parikh, Jebacyril Arockiaraj, Viktor Prasanna
-              </p>
-              <p class="venue">
-                2025 59th Asilomar Conference on Signals, Systems, and
-                Computers, 1557-1563, 2025
-              </p>
-            </article>
-          </li>
-        </ol>
-      </section>
-
-      <section class="section" aria-labelledby="service-heading">
-        <h2 id="service-heading">Service</h2>
-        <ul class="compact-list">
-          <li>
-            Reviewer, ACM Multimedia 2026, Asilomar 2026, CVPR 2026, HPDC
-            2026, HPEC 2025, TRETS 2025, ISFPGA 2025
-          </li>
-          <li>
-            Publicity Co-chair,
-            <a href="https://hipc.org/">HiPC</a> 2025
-          </li>
-          <li>
-            Publicity Chair,
-            <a href="https://hipc.org/">HiPC</a> 2026
-          </li>
-          <li>
-            Mentor,
-            <a href="https://iusstf.org/iusstf-viterbi-program">IUSSTF-Viterbi Program</a>,
-            2026
-          </li>
-        </ul>
-      </section>
-    </main>
-  </body>
+        <nav class="profile-links" aria-label="Profile links">
+          <a href="mailto:arockiar@usc.edu">Email</a>
+          <a href="https://scholar.google.com/citations?user=dSk9es4AAAAJ&amp;hl=en">Google Scholar</a>
+          <a href="https://www.linkedin.com/in/jebacyril-arockiaraj">LinkedIn</a>
+          <a href="https://github.com/jebacyrilarockiaraj">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">University of Southern California · Los Angeles, CA</div>
+    </div>
+  </footer>
+</body>
 </html>
