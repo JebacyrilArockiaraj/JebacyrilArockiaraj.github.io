@@ -131,7 +131,7 @@ main { flex: 1; width: 100%; }
 .footer-name { font: 400 1.25rem/1.4 var(--serif); color: white; }
 .footer-description { font-size: .875rem; color: #b6c6d4; margin-top: 5px; }
 .profile-links { display: flex; flex-wrap: wrap; gap: 10px 22px; }
-.profile-links a { color: var(--blue); text-decoration: none; font-size: .9375rem; }
+.profile-links a { color: var(--blue); text-decoration: underline; font-size: .9375rem; }
 .profile-links a:hover { color: #004e77; text-decoration: underline; }
 .site-footer a:focus-visible { outline-color: var(--sky); }
 .footer-bottom { border-top: 1px solid #365065; padding: 16px 0 22px; color: #b6c6d4; font-size: .8125rem; }
