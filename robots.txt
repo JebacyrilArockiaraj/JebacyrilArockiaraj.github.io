@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://jebacyrilarockiaraj.github.io/sitemap.xml
