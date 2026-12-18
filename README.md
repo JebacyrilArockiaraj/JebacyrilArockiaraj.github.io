@@ -19,9 +19,9 @@ Open `index.html` in a browser. All navigation uses relative file paths, so the 
 
 Edit each HTML file to update its content. Shared styles are in `site.css`; `site.js` controls the accessible mobile navigation. The portrait is `assets/profile.png`. The header and footer are included in each HTML page; update all six when changing navigation or footer information. Profile links are grouped beside the CV link on the home page.
 
-The home-page CV link points to `assets/cv.pdf`. Upload the final PDF at that exact path and commit it to `main` to make the link work; the PDF is intentionally pending the author's later upload.
+The home-page CV link points to `assets/cv.pdf`, compiled from the author's Overleaf project. To update the CV, compile `main.tex`, replace `assets/cv.pdf` with the resulting PDF, and commit it to `main`.
 
-Content was carried over from the existing public website on December 17, 2026. The publications page includes 10 papers from the author's Google Scholar profile, excluding the NysX poster at the author's request. Author and venue details were checked against arXiv, publisher metadata, and the author's CV where available. The author confirmed FedRAN's WACV 2027 acceptance and the under-review status of HyperWeave, StreamHD, and DuoCL. The gold-medal ranking, Ph.D. CGPA, and undergraduate CGPA were confirmed against the CV; award selection counts, mentoring details, and the master's CGPA of 4.0/4.0 were provided by the author. No resume document has been added to the public website.
+Content was carried over from the existing public website on December 17, 2026. The publications page includes 10 papers from the author's Google Scholar profile, excluding the NysX poster at the author's request. Author and venue details were checked against arXiv, publisher metadata, and the author's CV where available. The author confirmed FedRAN's WACV 2027 acceptance and the under-review status of HyperWeave, StreamHD, and DuoCL. The gold-medal ranking, Ph.D. CGPA, and undergraduate CGPA were confirmed against the CV; award selection counts, mentoring details, and the master's CGPA of 4.0/4.0 were provided by the author. Teaching instructor names were confirmed against the author's Overleaf CV.
 
 ## GitHub Pages
 
